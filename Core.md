@@ -1,0 +1,21 @@
+The `core` module provide the implementation of the `Forge` class which is the main feature of Elmyr.
+
+## Forge
+
+A `Forge` instance will work as a factory to help you generate _random_ data. By default, it can only forge primitives, Strings, Collections and Enums. It can also be extended with custom factories to forge your own classes.
+
+### The seed
+
+One of the main purpose of Elmyr is to be able to reproduce failing tests, event with random data. That's why every `Forge` instance has a seed value that can be use to set its state. Two forges with the same seed will generate the same data.
+
+To set the seed manually, you can use the seed property :
+
+```kotlin
+    forge.seed = 123456789L
+```
+
+In most test framework integrations, a failing test will print the automatic seed that made the test fail in the standard error stream. Eg: 
+
+> <FooTest.bar()> failed with Forge seed 0x4815162342  
+> Add the following line in your @Before method to reproduce :  
+>     forge.setSeed(0x4815162342L);
