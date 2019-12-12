@@ -49,18 +49,18 @@ If needed you can also use other artifacts, by replacing `core` with the artifac
 
 ## Artifacts Overview
 
-#### [`core`](Core.md)
+#### [`core`](Core)
 
 This is the core module of Elmyr, providing the base utilities to forge data for your tests. It is required by all the other modules.
 
-#### [`junit4`](Junit4.md)
+#### [`junit4`](Junit4)
 
 This artifact provides a JUnit4 Rule that simplify the process of writing JUnit4 style tests with Elmyr.
 
-#### [`junit5`](Junit5.md)
+#### [`junit5`](Junit5)
 
 This artifact provides a JUnit5 Extension that simplify the process of writing JUnit4 style tests with Elmyr.
 
-#### [`jvm`](JVM.md)
+#### [`jvm`](JVM)
 
 This artifact implements a bunch of ForgeryFactory to generate random standard from the java standard library.
