@@ -2,7 +2,7 @@ The `junit5` module provides integration with the JUnit5 Test Framework (aka Jup
 
 ## ForgeExtension
 
-When writing a JUnit5 test, you can add a `ForgeExtension` to your test class to benefit from the library.
+When writing a JUnit5 test, you can add a [`ForgeExtension`](ForgeExtension) to your test class to benefit from the library.
 
 ```kotlin
 @ExtendWith(ForgeExtension::class)
@@ -68,11 +68,9 @@ class FooTest {
 }
 ```
 
-
-
 ### Reproducible tests
 
-Whenever a test fails, or just to reproduce the same test exactly, you can use the `@ForgeConfiguration` 
+Whenever a test fails, or just to reproduce the same test exactly, you can use the [`@ForgeConfiguration`](ForgeConfiguration)
 annotation on your test class and set the seed. In case of a test failure, the seed that was used for the failing test
 will be printed in the error stream.
 
@@ -87,7 +85,9 @@ class FooTest {
 ### Custom Factories
 
 Chances are, you'll need to forge more than primitives or Strings. To do so you'll need to use [Factories](Core#Factories).
-A simple way to provide that to the extension is to use the `@ForgeConfiguration` annotation on your test class, as follow:
+A simple way to provide that to the extension is to use the 
+Whenever a test fails, or just to reproduce the same test exactly, you can use the [`@ForgeConfiguration`](ForgeConfiguration)
+annotation on your test class, as follow:
 
 ```kotlin
 @ExtendWith(ForgeExtension::class)

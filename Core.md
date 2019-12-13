@@ -19,3 +19,27 @@ In most test framework integrations, a failing test will print the automatic see
 > <FooTest.bar()> failed with Forge seed 0x4815162342  
 > Add the following line in your @Before method to reproduce :  
 >     forge.setSeed(0x4815162342L);
+
+### Default features
+
+A [`Forge`](Forge) allow you to generate many simple reproducible random data : Primitives, Strings, Collections and Enum values.
+You can find a full list of what's available in the [class's reference](Forge)
+
+### Factories
+
+For your own custom types, you can add an implementation of a [`ForgeryFactory`](ForgeryFactory), allowing the [`Forge`](Forge) to 
+generate those custom types according to your own rules.
+
+```
+data class Foo(val i: Int, val s: String)
+
+class FooForgeryFactory : ForgeryFactory<Foo> {
+	override fun getForgery(forge: Forge): Foo {
+        return Foo(forge.aPositiveInt(), forge.anHexadecimalString())
+    }
+}
+
+val forge = Forge().apply {
+	addFactory(FooForgeryFactory())
+}
+```
