@@ -3,6 +3,10 @@
 
 Mark a field, property or method parameter as a Regex based String forgery.
 
+### Parameters
+
+`value` - the regex pattern to match.
+
 ## Constructors
 
 ### &lt;init&gt;
@@ -11,11 +15,14 @@ Mark a field, property or method parameter as a Regex based String forgery.
 
 Mark a field, property or method parameter as a Regex based String forgery.
 
+##### Parameters
+
+`value` - the regex pattern to match.
 ## Properties
 
 ### value
 
 `val value: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)
 
-The regex pattern to match.
+the regex pattern to match.
 
