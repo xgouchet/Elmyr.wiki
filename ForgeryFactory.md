@@ -11,7 +11,7 @@ A ForgeryFactory is a class able to generate an object of the desired type based
 
 ### getForgery
 
-`abstract fun getForgery(forge: `[`Forge`](../-forge/index.md)`): T`
+`abstract fun getForgery(forge: `[`Forge`](Forge)`): T`
 
 ##### Parameters
 

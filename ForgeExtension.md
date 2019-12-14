@@ -2,14 +2,14 @@
 `class ForgeExtension : BeforeAllCallback, BeforeEachCallback, BeforeTestExecutionCallback, TestExecutionExceptionHandler, ParameterResolver`
 
 A JUnit Jupiter extension that can inject forgeries in the test class's fields/properties/method
-parameters (when annotated with [Forgery](#)). It can also inject a [Forge](#) instance in test methods
+parameters (when annotated with [Forgery](Forgery)). It can also inject a [Forge](Forge) instance in test methods
 without the need to annotate it.
 
 **See Also**
 
-[Forgery](#)
+[Forgery](Forgery)
 
-[Forge](#)
+[Forge](Forge)
 
 ## Constructors
 
@@ -18,14 +18,14 @@ without the need to annotate it.
 `ForgeExtension()`
 
 A JUnit Jupiter extension that can inject forgeries in the test class's fields/properties/method
-parameters (when annotated with [Forgery](#)). It can also inject a [Forge](#) instance in test methods
+parameters (when annotated with [Forgery](Forgery)). It can also inject a [Forge](Forge) instance in test methods
 without the need to annotate it.
 
 **See Also**
 
-[Forgery](#)
+[Forgery](Forgery)
 
-[Forge](#)
+[Forge](Forge)
 
 ## Functions
 

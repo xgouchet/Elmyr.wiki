@@ -5,9 +5,9 @@ Annotate a test class to configure the Forgery extension.
 
 ### Parameters
 
-`value` - the [ForgeConfigurator](#) instance to use (leave empty if not necessary).
+`value` - the [ForgeConfigurator](ForgeConfigurator) instance to use (leave empty if not necessary).
 
-`seed` - the seed to reset the [Forge](#) for each test.
+`seed` - the seed to reset the [Forge](Forge) for each test.
 
 ## Constructors
 
@@ -19,21 +19,21 @@ Annotate a test class to configure the Forgery extension.
 
 ##### Parameters
 
-`value` - the [ForgeConfigurator](#) instance to use (leave empty if not necessary).
+`value` - the [ForgeConfigurator](ForgeConfigurator) instance to use (leave empty if not necessary).
 
-`seed` - the seed to reset the [Forge](#) for each test.
+`seed` - the seed to reset the [Forge](Forge) for each test.
 ## Properties
 
 ### seed
 
 `val seed: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)
 
-the seed to reset the [Forge](#) for each test.
+the seed to reset the [Forge](Forge) for each test.
 
 
 ### value
 
 `val value: `[`KClass`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.reflect/-k-class/index.html)`<out ForgeConfigurator>`
 
-the [ForgeConfigurator](#) instance to use (leave empty if not necessary).
+the [ForgeConfigurator](ForgeConfigurator) instance to use (leave empty if not necessary).
 
