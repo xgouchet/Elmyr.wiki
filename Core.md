@@ -30,7 +30,7 @@ You can find a full list of what's available in the [class's reference](Forge)
 For your own custom types, you can add an implementation of a [`ForgeryFactory`](ForgeryFactory), allowing the [`Forge`](Forge) to 
 generate those custom types according to your own rules.
 
-```
+```kotlin
 data class Foo(val i: Int, val s: String)
 
 class FooForgeryFactory : ForgeryFactory<Foo> {
@@ -43,3 +43,18 @@ val forge = Forge().apply {
 	addFactory(FooForgeryFactory())
 }
 ```
+
+### Kotlin Delegates
+
+Some delegates are available to take advantage of the Kotlin language. To use them, make sure that your class implements the [`ForgeryAware`](ForgeryAware) interface. You can then use the following delegate properties:
+
+ - [`BooleanProperty`](BooleanProperty)
+ - [`IntProperty`](IntProperty)
+ - [`LongProperty`](LongProperty)
+ - [`FloatProperty`](FloatProperty)
+ - [`DoubleProperty`](DoubleProperty)
+ - [`NullableProperty`](NullableProperty)
+ - [`FactoryProperty`](FactoryProperty)
+ - [`FactoryListProperty`](FactoryListProperty)
+ - [`FactorySetProperty`](FactorySetProperty)
+
