@@ -85,9 +85,8 @@ class FooTest {
 ### Custom Factories
 
 Chances are, you'll need to forge more than primitives or Strings. To do so you'll need to use [Factories](Core#Factories).
-A simple way to provide that to the extension is to use the 
-Whenever a test fails, or just to reproduce the same test exactly, you can use the [`@ForgeConfiguration`](ForgeConfiguration)
-annotation on your test class, as follow:
+A simple way to provide that to the extension is to use the [`@ForgeConfiguration`](ForgeConfiguration) on your test class 
+and set a custom configurator class as the value.
 
 ```kotlin
 @ExtendWith(ForgeExtension::class)

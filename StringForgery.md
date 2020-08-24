@@ -5,7 +5,7 @@ Mark a field, property or method parameter as a String forgery.
 
 ### Parameters
 
-`value` - the [StringForgeryType](StringForgeryType) of String to forge
+`value` - the [StringForgeryType](StringForgeryType) of String to forge ([StringForgeryType.ALPHABETICAL](StringForgeryType#ALPHABETICAL) by default)
 
 `case` - the case to use ([Case.ANY](Case#ANY) by default).
 This will only be used for the following types :
@@ -16,13 +16,13 @@ This will only be used for the following types :
 
 ### &lt;init&gt;
 
-`StringForgery(value: `[`StringForgeryType`](StringForgeryType)`, case: `[`Case`](Case)` = Case.ANY)`
+`StringForgery(value: `[`StringForgeryType`](StringForgeryType)` = StringForgeryType.ALPHABETICAL, case: `[`Case`](Case)` = Case.ANY)`
 
 Mark a field, property or method parameter as a String forgery.
 
 ##### Parameters
 
-`value` - the [StringForgeryType](StringForgeryType) of String to forge
+`value` - the [StringForgeryType](StringForgeryType) of String to forge ([StringForgeryType.ALPHABETICAL](StringForgeryType#ALPHABETICAL) by default)
 
 `case` - the case to use ([Case.ANY](Case#ANY) by default).
 This will only be used for the following types :
@@ -44,5 +44,5 @@ This will only be used for the following types :
 
 `val value: `[`StringForgeryType`](StringForgeryType)
 
-the [StringForgeryType](StringForgeryType) of String to forge
+the [StringForgeryType](StringForgeryType) of String to forge ([StringForgeryType.ALPHABETICAL](StringForgeryType#ALPHABETICAL) by default)
 
