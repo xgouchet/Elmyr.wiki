@@ -33,16 +33,17 @@ class FooTest {
 
 You can inject :
 
- - Primitives, using [`@BoolForgery`](BoolForgery), [`@IntForgery`](IntForgery),
+ - Primitives (or collections of primitives), using [`@BoolForgery`](BoolForgery), [`@IntForgery`](IntForgery),
     [`@LongForgery`](LongForgery), [`@FloatForgery`](FloatForgery) or [`@DoubleForgery`](DoubleForgery);
- - Strings, using [`@StringForgery`](StringForgery) or [`@RegexForgery`](RegexForgery);
- - Any object or collection of objects (assuming the extension has an appropriate factory), 
+ - Strings (or collections of Strings), using [`@StringForgery`](StringForgery);
+ - Maps, using [`@MapForgery`](MapForgery)
+ - Any object, enum (or collection of objects or enums) (assuming the extension has an appropriate factory), 
     using [`@Forgery`](Forgery);
  - A [`Forge`](Forge) instance, without annotation needed.
 
 ### Property / Field injection
 
-Using the `@Forgery` annotation on a `lateinit var` property (or a non final Java field), you can have
+Using the any of the annotation mentionned above on a `lateinit var` property (or a non final Java field), you can have
 that property/field injected for each test methods automatically. This is usefull when you need a random input
 of the same type on all your test functions.
 
@@ -53,17 +54,16 @@ class FooTest {
     @Forgery
     lateinit var fakeFoo: Foo
 
-    @Forgery
-    lateinit var fakeFooList: List<Foo>
+    @IntForgery
+    lateinit var fakeIntList: List<Int>
 
-    @Forgery
-    lateinit var fakeFooSet: Set<Foo>
+    @StringForgery
+    lateinit var fakeStringSet: Set<String>
 
-    @Forgery
-    lateinit var fakeFooMap: Map<Foo, Bar>
-
-    @Forgery
-    lateinit var fakeMonth: Month
+    @MapForgery(
+        key = AdvancedForgery(string = [StringForgery(StringForgeryType.HEXADECIMAL)])
+    )
+    lateinit var fakeFooMap: Map<String, Foo>
 
 }
 ```
