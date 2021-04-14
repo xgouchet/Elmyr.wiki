@@ -10,8 +10,6 @@ Only one of each parameter can be provided.
 
 `string` - describes all the way a String can be forged
 
-`regex` - describes all the way a String can be forged with regex
-
 `int` - describes all the way a Int can be forged
 
 `long` - describes all the way a Long can be forged
@@ -20,11 +18,15 @@ Only one of each parameter can be provided.
 
 `double` - describes all the way a Double can be forged
 
+`map` - describes all the way a Map can be forged
+
+`pair` - describes all the way a Pair can be forged
+
 ## Constructors
 
 ### &lt;init&gt;
 
-`AdvancedForgery(string: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`StringForgery`](StringForgery)`> = emptyArray(), int: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`IntForgery`](IntForgery)`> = emptyArray(), long: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`LongForgery`](LongForgery)`> = emptyArray(), float: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`FloatForgery`](FloatForgery)`> = emptyArray(), double: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`DoubleForgery`](DoubleForgery)`> = emptyArray(), map: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`MapForgery`](MapForgery)`> = emptyArray())`
+`AdvancedForgery(string: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`StringForgery`](StringForgery)`> = emptyArray(), int: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`IntForgery`](IntForgery)`> = emptyArray(), long: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`LongForgery`](LongForgery)`> = emptyArray(), float: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`FloatForgery`](FloatForgery)`> = emptyArray(), double: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`DoubleForgery`](DoubleForgery)`> = emptyArray(), map: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`MapForgery`](MapForgery)`> = emptyArray(), pair: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`PairForgery`](PairForgery)`> = emptyArray())`
 
 Mark a field, property or method parameter as an advanced forgery.
 
@@ -35,8 +37,6 @@ Only one of each parameter can be provided.
 
 `string` - describes all the way a String can be forged
 
-`regex` - describes all the way a String can be forged with regex
-
 `int` - describes all the way a Int can be forged
 
 `long` - describes all the way a Long can be forged
@@ -44,6 +44,10 @@ Only one of each parameter can be provided.
 `float` - describes all the way a Float can be forged
 
 `double` - describes all the way a Double can be forged
+
+`map` - describes all the way a Map can be forged
+
+`pair` - describes all the way a Pair can be forged
 ## Properties
 
 ### double
@@ -77,6 +81,16 @@ describes all the way a Long can be forged
 ### map
 
 `val map: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`MapForgery`](MapForgery)`>`
+
+describes all the way a Map can be forged
+
+
+### pair
+
+`val pair: `[`Array`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)`<`[`PairForgery`](PairForgery)`>`
+
+describes all the way a Pair can be forged
+
 
 ### string
 

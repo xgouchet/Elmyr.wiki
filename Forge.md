@@ -827,6 +827,10 @@ a whitespace character
 a string containing only whitespaces
 
 
+### equals
+
+`open fun equals(other: `[`Any`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)`?): `[`Boolean`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
+
 ### getForgery
 
 `fun <reified T : `[`Any`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)`> getForgery(): T`
@@ -857,6 +861,10 @@ a new instance of type T, randomly forged with available factories
 **Return**
 a new instance of type T, randomly forged with available factories
 
+
+### hashCode
+
+`open fun hashCode(): `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)
 
 ### randomizeCase
 
@@ -896,6 +904,10 @@ Shuffles the order if the elements in a list (like shuffling a deck of card).
 **Return**
 a new list with the same elements as the input, but in a random order
 
+
+### toString
+
+`open fun toString(): `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)
 ## Companion Object Functions
 
 ### seed
